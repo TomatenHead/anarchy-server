@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anonymes Forum</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header>
+      <h1>Anonymes Forum</h1>
+      <p>Schreibe Beiträge und antworte spontan. Keine Anmeldung, keine Regeln.</p>
+    </header>
+
+    <section class="new-post">
+      <h2>Neuen Beitrag erstellen</h2>
+      <textarea id="postText" placeholder="Schreibe hier deinen Beitrag..."></textarea>
+      <div class="actions">
+        <button id="addPost">Posten</button>
+        <span id="status"></span>
+      </div>
+    </section>
+
+    <section class="feed">
+      <h2>Forum</h2>
+      <div id="posts"></div>
+    </section>
+  </div>
+
+  <template id="postTemplate">
+    <article class="post">
+      <div class="post-meta">
+        <span class="post-time"></span>
+        <button class="reply-btn">Antworten</button>
+      </div>
+      <p class="post-content"></p>
+      <div class="reply-area hidden">
+        <textarea class="reply-text" placeholder="Antwort hier..."></textarea>
+        <button class="send-reply">Antwort senden</button>
+      </div>
+      <div class="replies"></div>
+    </article>
+  </template>
+
+  <script src="script.js"></script>
+</body>
+</html>
